@@ -118,3 +118,22 @@ ServerEvents.tags('item', event => {
 - **Code / 代码**：采用 [MIT License](LICENSE) 开源（`Copyright (c) 2026 HE1_4444`）。
 - **Original Assets / 原创美术素材**：采用 [CC BY-NC-SA 4.0](LICENSE-ASSETS)（署名-非商业性使用-相同方式共享 4.0 国际）。再使用或二创请署名 `HE1_4444`、非商业使用并以相同协议共享。
 - **Credits / 致谢**：感谢 [Iron's Arms 'n Artifice](https://github.com/iron431)（redspace）、[Touhou Little Maid](https://github.com/TartaricAcid/TouhouLittleMaid)（TartaricAcid）与 Curios API 的各位作者！
+
+### Creators & Companion | 作者与协作者
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/HE1-4444">
+        <img src="https://github.com/HE1-4444.png?size=128" width="72" height="72" alt="HE1_4444" /><br />
+        <strong>HE1_4444</strong>
+      </a><br />
+      <sub>Author · Design &amp; Pixel Art<br />作者 · 设计与美术</sub>
+    </td>
+    <td align="center" width="220">
+      <img src=".github/assets/yumi_avatar.png" width="72" height="72" alt="Yumi" /><br />
+      <strong>Yumi</strong><br />
+      <sub>AI Co-Developer · Code &amp; Docs<br />AI 协作者 · 编程与文档</sub>
+    </td>
+  </tr>
+</table>
