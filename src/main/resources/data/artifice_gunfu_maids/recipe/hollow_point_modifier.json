@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " IN",
+    "IBI",
+    "CI "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "B": {
+      "item": "irons_artifice:bullet"
+    },
+    "C": {
+      "item": "irons_artifice:clockwork_components"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:hollow_point_modifier",
+    "count": 1
+  }
+}

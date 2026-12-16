@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " ES",
+    "GTE",
+    "CG "
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "T": {
+      "item": "irons_artifice:trick_bullet_modifier"
+    },
+    "C": {
+      "item": "irons_artifice:clockwork_components"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:lucky_ricochet_modifier",
+    "count": 1
+  }
+}

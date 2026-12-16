@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " CN",
+    " BC",
+    "P  "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "B": {
+      "item": "irons_artifice:bullet"
+    },
+    "P": {
+      "item": "irons_artifice:blackpowder"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:hollow_core_modifier",
+    "count": 1
+  }
+}

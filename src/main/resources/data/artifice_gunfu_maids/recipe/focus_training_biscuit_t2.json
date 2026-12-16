@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "artifice_gunfu_maids:focus_training_biscuit"
+    },
+    {
+      "item": "artifice_gunfu_maids:focus_training_biscuit"
+    },
+    {
+      "item": "artifice_gunfu_maids:focus_training_biscuit"
+    },
+    {
+      "item": "artifice_gunfu_maids:focus_training_biscuit"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "artifice_gunfu_maids:focus_training_biscuit_t2"
+  }
+}

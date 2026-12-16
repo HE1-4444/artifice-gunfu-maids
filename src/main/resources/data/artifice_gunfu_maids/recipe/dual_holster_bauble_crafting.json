@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "touhou_little_maid"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LGL",
+    "HMB",
+    "L L"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "M": {
+      "item": "irons_artifice:mechanical_components"
+    },
+    "H": {
+      "item": "irons_artifice:hair_trigger_modifier"
+    },
+    "B": {
+      "item": "irons_artifice:buffer_spring_modifier"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:dual_holster_bauble",
+    "count": 1
+  }
+}

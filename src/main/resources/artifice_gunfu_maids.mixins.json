@@ -1,0 +1,39 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.yumi.artificegunfumaids.mixin",
+  "plugin": "com.yumi.artificegunfumaids.mixin.ArtificeMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BulletMixin",
+    "FoodDataMixin",
+    "GrimFlameEntityMixin",
+    "GrimFlameLivingEntityMixin",
+    "GunContainerMixin",
+    "GunItemMixin",
+    "GunplayManagerMixin",
+    "LivingEntityArmorMixin",
+    "LivingEntityStasisMixin",
+    "MobStasisMixin",
+    "RecoilStateMixin",
+    "SoulfireCoinMixin",
+    "TopLoadConfigMixin",
+    "compat.maid.MaidFollowOwnerTaskMixin"
+  ],
+  "client": [
+    "client.AmmoCountHudOverlayMixin",
+    "client.CrosshairRendererMixin",
+    "client.EntityTurnMixin",
+    "client.EntityGlowMixin",
+    "client.EntityTeamColorMixin",
+    "client.GrimFlameEntityRenderDispatcherMixin",
+    "client.GrimFlameScreenEffectMixin",
+    "client.GunArmPosesMixin",
+    "client.GunInHandRendererMixin",
+    "client.InputHandlerMixin",
+    "client.RecoilManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

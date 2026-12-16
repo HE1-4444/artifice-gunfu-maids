@@ -1,0 +1,27 @@
+{
+  "parent": "artifice_gunfu_maids:triple_coin_ricochet",
+  "criteria": {
+    "ten_coin_ricochet": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.artifice_gunfu_maids.ten_coin_ricochet.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "artifice_gunfu_maids:lucky_ricochet_modifier"
+    },
+    "title": {
+      "translate": "advancements.artifice_gunfu_maids.ten_coin_ricochet.title"
+    }
+  },
+  "requirements": [
+    [
+      "ten_coin_ricochet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

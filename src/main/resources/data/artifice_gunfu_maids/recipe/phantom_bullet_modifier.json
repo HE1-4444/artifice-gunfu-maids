@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LAE",
+    "AQA",
+    "CAL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "E": {
+      "type": "artifice_gunfu_maids:enchanted_book",
+      "enchantment": "minecraft:infinity",
+      "min_level": 1
+    },
+    "Q": {
+      "item": "irons_artifice:enchanted_bullet_modifier"
+    },
+    "C": {
+      "item": "irons_artifice:clockwork_components"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:phantom_bullet_modifier",
+    "count": 1
+  }
+}

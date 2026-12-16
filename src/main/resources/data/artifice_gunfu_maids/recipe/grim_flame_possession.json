@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NLN",
+    "WPW",
+    "ORO"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "O": {
+      "item": "irons_artifice:overcharged_powder_modifier"
+    },
+    "R": {
+      "item": "irons_artifice:mechanical_repeater_modifier"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:grim_flame_possession",
+    "count": 1
+  }
+}

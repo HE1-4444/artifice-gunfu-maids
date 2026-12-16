@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "touhou_little_maid"
+    }
+  ],
+  "type": "touhou_little_maid:altar_recipe_serializers",
+  "category": "misc",
+  "entity": "minecraft:item",
+  "group": "altar_recipe",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "irons_artifice:mechanical_components"
+    },
+    {
+      "item": "irons_artifice:hair_trigger_modifier"
+    },
+    {
+      "item": "irons_artifice:buffer_spring_modifier"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+  "power": 0.25,
+  "result": {
+    "count": 1,
+    "id": "artifice_gunfu_maids:dual_holster_bauble"
+  }
+}

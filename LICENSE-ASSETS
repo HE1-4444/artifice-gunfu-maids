@@ -1,0 +1,35 @@
+Asset License — Artifice: Gun-Fu & Maids
+========================================
+
+Copyright (c) 2026 HE1_4444
+
+All original visual and artistic assets created for "Artifice: Gun-Fu & Maids"
+— including textures, item/effect/HUD sprites, animated flame frames, models,
+and the mod logo located under `src/main/resources/assets/` and
+`src/main/resources/logo.png` — are licensed under the:
+
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (CC BY-NC-SA 4.0)
+
+Full legal text:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Summary of Terms (Non-binding overview):
+- Attribution (BY): You must give appropriate credit to HE1_4444, provide a
+  link to this repository and the license, and indicate if changes were made.
+- NonCommercial (NC): You may not use these assets for commercial purposes.
+- ShareAlike (SA): If you remix, transform, or build upon these assets, you
+  must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+
+中文简明说明（非正式法律译文，以官方英文条款为准）：
+本模组 `src/main/resources/assets/` 下与 `logo.png` 中的全部原创美术贴图、
+图标、火焰动画与视觉素材均采用 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享 4.0 国际）**
+许可协议：
+- **署名（BY）**：再使用、修改或二次分发时必须清晰注明原作者 `HE1_4444` 并附上本开源仓库与协议链接。
+- **非商业性使用（NC）**：不得将上述美术素材用于商业用途。
+- **相同方式共享（SA）**：基于上述美术素材进行的二次创作与修改必须沿用相同的 CC BY-NC-SA 4.0 协议发布。
+
+Third-Party Notice:
+This mod is an independent addon. All names, trademarks, APIs, and assets of
+Minecraft, NeoForge, Iron's Arms 'n Artifice, Touhou Little Maid, and Curios
+remain the property of their respective authors and are NOT redistributed here.

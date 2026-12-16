@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SCS",
+    "NMN",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "C": {
+      "item": "irons_artifice:clockwork_components"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "M": {
+      "item": "artifice_gunfu_maids:iron_extended_magazine_modifier"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:netherite_extended_magazine_modifier",
+    "count": 1
+  }
+}

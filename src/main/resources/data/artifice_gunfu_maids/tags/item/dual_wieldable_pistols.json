@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "irons_artifice:flintlock", "required": false },
+    { "id": "irons_artifice:blackpowder_pistol", "required": false },
+    { "id": "irons_artifice:blackpowder_revolver", "required": false }
+  ]
+}

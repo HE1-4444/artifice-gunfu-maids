@@ -1,0 +1,30 @@
+# Gradle & Build outputs
+.gradle/
+build/
+run/
+out/
+bin/
+
+# IDE & OS metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Local private configuration & third-party dependency jars
+local.properties
+libs/*.jar
+
+# Local working drafts, reference extractions & helper generators (NEVER commit third-party ARR assets)
+extracted_ref_icons/
+texture_references/
+blockbench_pose_kit/
+mob_effect_icons/
+tools/
+release_1.0.0/

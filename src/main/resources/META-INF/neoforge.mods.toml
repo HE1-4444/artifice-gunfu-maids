@@ -1,0 +1,58 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT (Code) & CC BY-NC-SA 4.0 (Assets)"
+issueTrackerURL = "https://github.com/HE1-4444/artifice-gunfu-maids/issues"
+
+[[mods]]
+modId = "artifice_gunfu_maids"
+version = "1.0.0"
+displayName = "Artifice: Gun-Fu & Maids"
+displayURL = "https://github.com/HE1-4444/artifice-gunfu-maids"
+logoFile = "logo.png"
+logoBlur = false
+authors = "HE1_4444"
+credits = "Iron's Arms 'n Artifice (redspace), Touhou Little Maid (TartaricAcid), Curios API"
+description = '''
+An addon for Iron's Arms 'n Artifice bringing stylish gun-fu mechanics, playful firearm modifiers, and companion synergy:
+- Pistol-only dual wielding with dedicated offhand controls and holster gear.
+- Tactical firearm modifiers, custom magazines, specialized ammo tips, Lucky Coins, and "Grim Flame Possession".
+- Optional Touhou Little Maid & Curios integration so your maids can fight accurately with firearms, dual-wield, and toss coins alongside you.
+'''
+
+[[mixins]]
+config = "artifice_gunfu_maids.mixins.json"
+
+[[dependencies.artifice_gunfu_maids]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.artifice_gunfu_maids]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.artifice_gunfu_maids]]
+modId = "irons_artifice"
+type = "required"
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.artifice_gunfu_maids]]
+modId = "touhou_little_maid"
+type = "optional"
+versionRange = "[1.5.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.artifice_gunfu_maids]]
+modId = "curios"
+type = "optional"
+versionRange = "[9.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CHC",
+    "CBC",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "H": {
+      "item": "minecraft:honey_bottle"
+    },
+    "B": {
+      "item": "irons_artifice:bullet"
+    },
+    "S": {
+      "item": "irons_artifice:simple_mechanical_components"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:copper_extended_magazine_modifier",
+    "count": 1
+  }
+}

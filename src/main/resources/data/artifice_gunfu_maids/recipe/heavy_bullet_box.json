@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IMI",
+    "XBX",
+    "ILI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "irons_artifice:mechanical_components"
+    },
+    "X": {
+      "item": "irons_artifice:bullet_box"
+    },
+    "B": {
+      "item": "irons_artifice:bullet"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  },
+  "result": {
+    "id": "artifice_gunfu_maids:heavy_bullet_box",
+    "count": 1
+  }
+}
