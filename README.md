@@ -1,5 +1,15 @@
 # Artifice: Gun-Fu & Maids | 巧械：枪斗术与女仆
 
+<p>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/artifice-gun-fu-maids" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/curseforge_46h.png" alt="Available on CurseForge" height="40" />
+  </a>
+  &nbsp;
+  <a href="https://modrinth.com/mod/artifice-gun-fu-maids" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_46h.png" alt="Available on Modrinth" height="40" />
+  </a>
+</p>
+
 An addon for **Iron's Arms 'n Artifice** (Minecraft `1.21.1` / NeoForge) that brings stylish gun-fu combat, playful firearm modifiers, pistol dual-wielding, and optional **Touhou Little Maid** & **Curios** synergy.
 
 一款面向 **《铁艺军械 / Iron's Arms 'n Artifice》**（Minecraft `1.21.1` NeoForge）的扩展附属模组，为你带来爽快的枪斗术玩法、趣味枪械改装件、手枪双持体验，以及可选的**车万女仆**与 **Curios** 联动。
