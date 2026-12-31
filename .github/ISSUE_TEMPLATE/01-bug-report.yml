@@ -1,0 +1,97 @@
+name: "[Bug] Bug 反馈 / 崩溃报告 (Bug Report)"
+description: "反馈游戏崩溃、玩法机制异常或渲染问题 / Report crashes, gameplay bugs, or visual/audio issues"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮助改进 **《巧械：枪斗术与女仆》(Artifice: Gun-Fu & Maids)**！请尽量填齐以下信息并附上完整日志（`latest.log` 与 `crash-reports`）。
+        Thank you for helping improve **Artifice: Gun-Fu & Maids**! Please fill out the fields below and attach full logs (`latest.log` and crash reports) so we can locate the root cause quickly.
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: "本模组版本 / Mod Version"
+      description: "请填写 JAR 文件名上的准确版本号 / Exact version from the mod JAR filename"
+      placeholder: "e.g. 1.0.0 / 1.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: loader_version
+    attributes:
+      label: "Minecraft 与 NeoForge 版本 / Minecraft & NeoForge Version"
+      placeholder: "e.g. MC 1.21.1 / NeoForge 21.1.219"
+    validations:
+      required: true
+
+  - type: input
+    id: deps_version
+    attributes:
+      label: "前置与联动模组版本 / Dependency & Integration Versions"
+      description: "必填前置 Iron's Arms 'n Artifice (IAA) 版本；如装有车万女仆 / Curios 请一并填写 / Required: IAA version; also list Touhou Little Maid & Curios if installed"
+      placeholder: "e.g. IAA x.x.x; TLM 1.5.4; Curios 9.x.x (or None / 无)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "运行环境 / Environment"
+      options:
+        - "单人游戏 / 本地客户端 (Singleplayer)"
+        - "多人联机服务端 + 客户端 (Dedicated Server / Multiplayer)"
+        - "大型整合包环境 (Modpack, >30 mods)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "问题类型 / Issue Category"
+      options:
+        - "启动阶段崩溃 (Startup Crash)"
+        - "游戏内运行崩溃 (Runtime Crash)"
+        - "枪械 / 配件 / 玩法机制异常 (Gameplay / Mechanics)"
+        - "车万女仆 / Curios 联动异常 (Maid / Curios Compat)"
+        - "模型 / 贴图 / 动画 / 音效渲染异常 (Visual / Audio)"
+        - "其他 (Other)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "问题描述与复现步骤 / Description & Steps to Reproduce"
+      description: "请写明你的操作步骤、实际结果和期望结果 / Describe what you did, what happened, and what you expected"
+      placeholder: |
+        1. 装备了 xxx 枪械与 xxx 配件 / Equipped gun X with modifier Y...
+        2. 执行了 xxx 操作 / Fired / reloaded / summoned maid...
+        3. 实际表现 / Actual behavior: ...
+        4. 期望表现 / Expected behavior: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "日志与崩溃报告 / Logs & Crash Report"
+      description: |
+        请直接将 `logs/latest.log` 与 `crash-reports/crash-*.txt` 拖入此处，或粘贴 mclo.gs / Pastebin 链接；若上传压缩包，请在上方简述现象与版本。
+        Drag and drop `logs/latest.log` and `crash-reports/crash-*.txt` here, or paste a mclo.gs / Pastebin link. Avoid launcher popup screenshots only.
+      placeholder: "在此拖拽文件或粘贴日志链接 / Drag log files here or paste log URLs..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "提交前自检 / Pre-submission Checklist"
+      options:
+        - label: "我已确认安装了前置 Iron's Arms 'n Artifice 且版本匹配 / I have Iron's Arms 'n Artifice installed for the matching MC & NeoForge version"
+          required: true
+        - label: "我已检索现有 Issues，确认未重复提交 / I have searched existing issues to avoid duplicates"
+          required: true
+        - label: "（建议）大型整合包启动崩溃已尽量附带完整 latest.log 以便排查冲突 / (Recommended) Full latest.log is included for modpack startup crashes"
+          required: false
