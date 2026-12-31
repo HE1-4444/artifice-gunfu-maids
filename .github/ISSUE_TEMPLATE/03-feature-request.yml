@@ -1,0 +1,34 @@
+name: "[Feature] 功能建议 / 平衡与联动许愿 (Feature Request)"
+description: "提出新枪械、改装配件、机制平衡或跨模组联动建议 / Suggest new guns, modifiers, balance tweaks, or integrations"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "建议方向 / Area"
+      options:
+        - "新枪械 / 配件 / 饰品构想 (New Gun / Modifier / Curio)"
+        - "现有玩法机制或数值平衡调整 (Gameplay / Balance)"
+        - "车万女仆 / Curios / 其他模组联动 (Mod Integration)"
+        - "美术 / 模型 / 音效 / 本地化建议 (Art / Audio / Localization)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "核心想法与设计说明 / Proposal"
+      description: "请清晰说明你想新增或调整的内容，以及期望改善的体验 / Describe your idea and what problem or experience it improves"
+      placeholder: "我希望... / I would like to suggest..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: "补充参考资料（可选）/ References (Optional)"
+      description: "可附参考截图、视频、同类机制或配置项建议 / Screenshots, videos, similar mechanics, or config ideas"
+      placeholder: "Optional / 可选"
+    validations:
+      required: false
