@@ -1,0 +1,42 @@
+name: "[Compat] 跨模组冲突 / 兼容性反馈 (Mod Compatibility)"
+description: "反馈与其他模组（尤其是 IAA 附属、HUD、渲染或光影）的冲突与联动需求 / Report mod conflicts or compatibility requests"
+title: "[Compat] "
+labels: ["compatibility"]
+body:
+  - type: input
+    id: other_mod
+    attributes:
+      label: "冲突 / 目标模组名称与版本 / Conflicting or Target Mod"
+      description: "请填写对方模组名、ModID、版本号与链接；如为自制或整合包私有模组请特别注明 / Include mod name, ModID, version, and link (note if custom/private)"
+      placeholder: "e.g. Warfront Arsenal (warfront_arsenal_9141) 1.0.0-r20"
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: "本模组 / IAA / NeoForge 版本 / Mod, IAA & NeoForge Versions"
+      placeholder: "e.g. artifice_gunfu_maids 1.0.0 | IAA x.x.x | NeoForge 21.1.219"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: conflict_type
+    attributes:
+      label: "冲突类型 / Conflict Type"
+      options:
+        - "启动崩溃 / Mixin 注入冲突 (Startup / Mixin Conflict)"
+        - "界面 / 准星 / HUD / 手部渲染异常 (HUD / Render Conflict)"
+        - "按键冲突或机制互不生效 (Keybind / Mechanics Conflict)"
+        - "希望新增联动兼容支持 (Compatibility Request)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "冲突详情与日志 / Details & Logs"
+      description: "请描述具体表现，并拖入完整 `latest.log`（Mixin 冲突必须提供完整日志） / Describe the conflict and attach the full `latest.log` (required for Mixin conflicts)"
+      placeholder: "在此描述冲突表现并上传 latest.log / Describe the conflict and drag latest.log here..."
+    validations:
+      required: true
