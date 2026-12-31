@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "MC 百科词条与短评区 / MCMOD Page (Wiki & Q&A)"
+    url: https://www.mcmod.cn/class/33963.html
+    about: "中文玩法咨询、简介与日常交流 / Chinese mod guide, comments, and casual questions."
+  - name: "CurseForge 发布页 / CurseForge"
+    url: https://www.curseforge.com/minecraft/mc-mods/artifice-gun-fu-maids
+    about: "查看发布版本与更新日志 / View releases and changelogs."
+  - name: "Modrinth 发布页 / Modrinth"
+    url: https://modrinth.com/mod/artifice-gun-fu-maids
+    about: "查看发布版本与更新日志 / View releases and changelogs."
